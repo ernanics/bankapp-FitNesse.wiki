@@ -47,4 +47,6 @@
 * Na página do projeto **Testes de Aceitação - BankApp** (http://localhost:<numero da porta>/BankApp), clique em: **C A I X A_ E L E T R O N I C O_ Sacar Dinheiro**
 * Clique em **Suite**, então o sistema irá executar todos os testes de aceitação. Você pode executar teste a teste clicando nos links dentro da Suite de testes e clicando no botão **Test**
 
+**Passo 5 - Criação das Fixtures**
+* Crie as Fixtures no seu projeto. O nome das classes está definido no próprio teste, por exemplo br.ufsc.fit.fixtures.WithDrawActionFixtureTest, esta classe deverá estender ActionFixture. Dê uma olhada nos exemplos na branch FitEx001. Execute os testes até obter sucesso em todos. 
 
