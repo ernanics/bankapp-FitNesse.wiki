@@ -45,4 +45,6 @@
 
 **Passo 4 - Execução de Testes**
 * Na página do projeto **Testes de Aceitação - BankApp** (http://localhost:<numero da porta>/BankApp), clique em: **C A I X A_ E L E T R O N I C O_ Sacar Dinheiro**
+* Clique em **Suite**, então o sistema irá executar todos os testes de aceitação. Você pode executar teste a teste clicando nos links dentro da Suite de testes e clicando no botão **Test**
+
 
