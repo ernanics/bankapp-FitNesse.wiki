@@ -22,3 +22,14 @@
 > Pronto! O Projeto está configurado e você está trabalhando em uma branch própria.
 
 
+**Passo 2 - Executar o fitnesse-stadalone**
+* Os testes de aceitação escritos utilizado o Fit ficam armazenados em uma Wiki, e sua execução também é realizada a partir desta Wiki. A versão standalone do Fit permite rodar essa Wiki localmente, para fazer isto, siga as instruções abaixo:
+> Abra um terminal (Prompt de Comando) e vá para a raiz do projeto: **cd C:\Users\username\git\bankapp-FitNesse**
+>
+> Então execute o comando **java -jar fitnesse-standalone.jar**
+>
+> O serviço da Wiki será iniciado na porta 80, caso a porta 80 da sua máquina esteja ocupada, selecione uma outra porta usando o argumento -p <número da porta>, exemplo, **java -jar fitnesse-standalone.jar -p 8080**
+>
+> Quando aparecer a mensagem no terminal **Starting FitNesse on port: 8080**, abra um navegado e acesse a url http://localhost:<número da porta>. Atenção, não feche o terminal, senão você irá finalizar o serviço.
+
+
