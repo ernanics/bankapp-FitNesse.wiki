@@ -32,4 +32,17 @@
 >
 > Quando aparecer a mensagem no terminal **Starting FitNesse on port: 8080**, abra um navegado e acesse a url http://localhost:<número da porta>. Atenção, não feche o terminal, senão você irá finalizar o serviço.
 
+**Passo 3 - Configurar Wiki**
+* Na página principal, clique em **Testes de Aceitação - BankApp**
+* Clique no botão **Edit** e altere os seguintes valores, para valores correspondentes da sua máquina:
+> Localização das Fixtures (glue code)
+> classpath: /Users/ernani/Documents/GitHub/bankapp-FitNesse/bankapp
+>
+> Biblioteca FitLibrary[?] e dependências
+> classpath: /Users/ernani/Documents/GitHub/bankapp-FitNesse/fitnesse-standalone.jar
+> classpath: /Users/ernani/Documents/GitHub/bankapp-FitNesse/fitlibrary-2.0.jar
+> classpath: /Users/ernani/Documents/GitHub/bankapp-FitNesse/lib/*.jar
+
+**Passo 4 - Execução de Testes**
+* Na página do projeto **Testes de Aceitação - BankApp** (http://localhost:<numero da porta>/BankApp), clique em: **C A I X A_ E L E T R O N I C O_ Sacar Dinheiro**
 
