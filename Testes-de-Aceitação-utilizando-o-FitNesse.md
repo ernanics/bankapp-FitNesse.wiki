@@ -50,3 +50,4 @@
 **Passo 5 - Codificação do glue code**
 * Quando utilizamos Fit Tables chamamos o glued code de Fixtures. Então, agora é a hora de criar as Fixtures no seu projeto. O nome das classes está definido no próprio teste, por exemplo br.ufsc.fit.fixtures.WithDrawActionFixtureTest, esta classe deverá estender ActionFixture. Dê uma olhada nos exemplos na branch FitEx001. Execute os testes até obter sucesso em todos. 
 
+Mais informações em: http://fitnesse.org
